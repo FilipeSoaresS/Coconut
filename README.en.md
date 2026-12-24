@@ -1,0 +1,74 @@
+<div align="center">
+
+[Português](./README.md) · **English** · [简体中文](./README.zh-CN.md)
+
+<img src="./assets/coconut-logo.png" alt="Original Coconut logo" width="108" />
+
+<img src="./assets/banner.en.svg" alt="Coconut Mod Manager — Your library. Your rules." width="920" />
+
+**Manage your mods. Keep your settings. Play your way.**
+
+[![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![Version](https://img.shields.io/badge/Version-1.15.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![Status](https://img.shields.io/badge/Status-In_preparation-713BFF?style=for-the-badge)](#distribution)
+
+[Overview](#overview) · [Features](#features) · [Updates](#updates) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
+
+</div>
+
+---
+
+## Overview
+
+Coconut is an independent mod manager for Windows, designed to make managing files and profiles an organized, visual and intuitive experience.
+
+<div align="center">
+<img src="./assets/biblioteca-preview.png" alt="Preview of the Coconut mod library with fictional data" width="920" />
+<br />
+<sub>Distribution edition preview · Illustrative data</sub>
+</div>
+
+## Features
+
+| | The Coconut experience |
+| :-- | :-- |
+| 📦 **Mod library** | Import ZIP packages, organize your collection and review batch installations. |
+| 🎛️ **Individual control** | Enable, disable, update or uninstall compatible mods. |
+| 🗂️ **Profiles** | Organize settings by installation and maintain a shared library. |
+| 🛡️ **Backups and recovery** | Preserve previous files and track changes with operation logs. |
+| 🔗 **Dependencies** | Identify declared prerequisites before installing. |
+| 🔄 **Updates** | A dedicated update center for the application and mods. |
+
+## Updates
+
+<div align="center">
+<img src="./assets/central-atualizacoes.png" alt="Coconut 1.15.0 update center preview" width="650" />
+<br />
+<sub>Update center preview · Application and mod updates are independent.</sub>
+</div>
+
+The official distribution channel will be [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
+
+- New application versions will be distributed through installers with a verifiable signed manifest.
+- The installer’s SHA-256 integrity and manifest signature will be checked before installation.
+- Profiles, mods, settings and backups will be preserved during updates.
+- Installation requires user confirmation; the application does not accept unverified versions.
+
+## Distribution
+
+> [!NOTE]
+> The distribution edition is in preparation. No public installer has been published here yet. Online updates will be enabled after the first signed release becomes available.
+
+This repository is reserved for Coconut's documentation, releases and updates. The application's source code remains private.
+
+Coconut is an independent tool and is not affiliated with game developers or publishers. The public edition does not include game files or third-party mods. Only use content and modifications you are authorized to use. Applicable third-party library licenses will be documented in the distribution.
+
+---
+
+<div align="center">
+
+**COCONUT MOD MANAGER** · Developed by [Filipe Soares](https://github.com/FilipeSoaresS)
+
+<img src="./assets/coconut-logo.png" alt="Coconut" width="45" />
+
+</div>

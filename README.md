@@ -1,5 +1,7 @@
 <div align="center">
 
+**Português** · [English](./README.en.md) · [简体中文](./README.zh-CN.md)
+
 <img src="./assets/coconut-logo.png" alt="Logo original Coconut" width="108" />
 
 <img src="./assets/banner.svg" alt="Coconut Mod Manager — Sua biblioteca, suas regras" width="920" />

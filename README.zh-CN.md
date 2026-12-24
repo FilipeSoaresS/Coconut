@@ -1,0 +1,74 @@
+<div align="center">
+
+[Português](./README.md) · [English](./README.en.md) · **简体中文**
+
+<img src="./assets/coconut-logo.png" alt="Coconut 原版标志" width="108" />
+
+<img src="./assets/banner.zh-CN.svg" alt="Coconut 模组管理器 — 你的模组库，由你掌控。" width="920" />
+
+**轻松管理模组，保留个人设置，自由畅玩。**
+
+[![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![版本](https://img.shields.io/badge/版本-1.15.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![状态](https://img.shields.io/badge/状态-准备中-713BFF?style=for-the-badge)](#发行)
+
+[概述](#概述) · [功能](#功能) · [更新](#更新) · [版本发布](https://github.com/FilipeSoaresS/Coconut/releases)
+
+</div>
+
+---
+
+## 概述
+
+Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观且井然有序的界面，简化文件和配置档案的管理。
+
+<div align="center">
+<img src="./assets/biblioteca-preview.png" alt="Coconut 模组库预览，使用虚构的示例数据" width="920" />
+<br />
+<sub>发行版预览 · 示例数据</sub>
+</div>
+
+## 功能
+
+| | Coconut 使用体验 |
+| :-- | :-- |
+| 📦 **模组库** | 导入 ZIP 压缩包，管理模组集合，并确认批量安装。 |
+| 🎛️ **单独控制** | 启用、禁用、更新或卸载兼容的模组。 |
+| 🗂️ **配置档案** | 按安装实例组织设置，并维护共享模组库。 |
+| 🛡️ **备份与恢复** | 保留原始文件，并通过操作日志追踪变更。 |
+| 🔗 **依赖项** | 在安装前识别已声明的前置依赖。 |
+| 🔄 **更新** | 程序和模组各自拥有独立的更新流程。 |
+
+## 更新
+
+<div align="center">
+<img src="./assets/central-atualizacoes.png" alt="Coconut 1.15.0 更新中心预览" width="650" />
+<br />
+<sub>更新中心预览 · 程序更新与模组更新相互独立</sub>
+</div>
+
+[GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases) 将作为正式发行渠道。
+
+- 新版本的程序将通过带有可验证签名清单的安装程序发布。
+- 安装前会验证安装程序的 SHA-256 完整性以及清单签名。
+- 更新过程中将保留配置档案、模组、设置和备份。
+- 安装需要用户确认；程序不会接受未经验证的版本。
+
+## 发行
+
+> [!NOTE]
+> 发行版正在准备中，目前尚未在此页面发布公开安装程序。首个已签名版本可用后，将启用在线更新功能。
+
+本仓库仅用于 Coconut 的文档、版本发布和更新。程序源代码保持私有。
+
+Coconut 是独立工具，与任何游戏开发商或发行商无从属关系。公开发行版不包含游戏文件或第三方模组。请仅使用您有权使用的内容和修改。发行包将提供适用的第三方库许可说明。
+
+---
+
+<div align="center">
+
+**COCONUT MOD MANAGER** · 由 [Filipe Soares](https://github.com/FilipeSoaresS) 开发
+
+<img src="./assets/coconut-logo.png" alt="Coconut" width="45" />
+
+</div>
