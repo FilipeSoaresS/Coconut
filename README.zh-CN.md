@@ -9,7 +9,7 @@
 **轻松管理模组，保留个人设置，自由畅玩。**
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![版本](https://img.shields.io/badge/版本-1.15.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![版本](https://img.shields.io/badge/版本-1.16.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![状态](https://img.shields.io/badge/状态-准备中-713BFF?style=for-the-badge)](#发行)
 
 [概述](#概述) · [功能](#功能) · [更新](#更新) · [版本发布](https://github.com/FilipeSoaresS/Coconut/releases)
@@ -23,7 +23,7 @@
 Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观且井然有序的界面，简化文件和配置档案的管理。
 
 <div align="center">
-<img src="./assets/biblioteca-preview.png" alt="Coconut 模组库预览，使用虚构的示例数据" width="920" />
+<img src="./assets/biblioteca-preview.zh-CN.png" alt="Coconut 模组库预览，使用虚构的示例数据" width="920" />
 <br />
 <sub>发行版预览 · 示例数据</sub>
 </div>
@@ -37,12 +37,13 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 | 🗂️ **配置档案** | 按安装实例组织设置，并维护共享模组库。 |
 | 🛡️ **备份与恢复** | 保留原始文件，并通过操作日志追踪变更。 |
 | 🔗 **依赖项** | 在安装前识别已声明的前置依赖。 |
+| 🌐 **语言** | 可在侧边栏选择葡萄牙语、英语和简体中文。 |
 | 🔄 **更新** | 程序和模组各自拥有独立的更新流程。 |
 
 ## 更新
 
 <div align="center">
-<img src="./assets/central-atualizacoes.png" alt="Coconut 1.15.0 更新中心预览" width="650" />
+<img src="./assets/central-atualizacoes.zh-CN.png" alt="Coconut 1.16.0 更新中心预览" width="650" />
 <br />
 <sub>更新中心预览 · 程序更新与模组更新相互独立</sub>
 </div>

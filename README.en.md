@@ -9,7 +9,7 @@
 **Manage your mods. Keep your settings. Play your way.**
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![Version](https://img.shields.io/badge/Version-1.15.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![Version](https://img.shields.io/badge/Version-1.16.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![Status](https://img.shields.io/badge/Status-In_preparation-713BFF?style=for-the-badge)](#distribution)
 
 [Overview](#overview) · [Features](#features) · [Updates](#updates) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
@@ -23,7 +23,7 @@
 Coconut is an independent mod manager for Windows, designed to make managing files and profiles an organized, visual and intuitive experience.
 
 <div align="center">
-<img src="./assets/biblioteca-preview.png" alt="Preview of the Coconut mod library with fictional data" width="920" />
+<img src="./assets/biblioteca-preview.en.png" alt="Preview of the Coconut mod library with fictional data" width="920" />
 <br />
 <sub>Distribution edition preview · Illustrative data</sub>
 </div>
@@ -37,12 +37,13 @@ Coconut is an independent mod manager for Windows, designed to make managing fil
 | 🗂️ **Profiles** | Organize settings by installation and maintain a shared library. |
 | 🛡️ **Backups and recovery** | Preserve previous files and track changes with operation logs. |
 | 🔗 **Dependencies** | Identify declared prerequisites before installing. |
+| 🌐 **Languages** | Português, English and 简体中文, selectable in the sidebar. |
 | 🔄 **Updates** | A dedicated update center for the application and mods. |
 
 ## Updates
 
 <div align="center">
-<img src="./assets/central-atualizacoes.png" alt="Coconut 1.15.0 update center preview" width="650" />
+<img src="./assets/central-atualizacoes.en.png" alt="Coconut 1.16.0 update center preview" width="650" />
 <br />
 <sub>Update center preview · Application and mod updates are independent.</sub>
 </div>

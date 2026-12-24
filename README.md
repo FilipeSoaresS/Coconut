@@ -9,7 +9,7 @@
 **Gerencie seus mods. Preserve sua configuração. Jogue do seu jeito.**
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![Versão](https://img.shields.io/badge/Versão-1.15.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![Versão](https://img.shields.io/badge/Versão-1.16.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![Status](https://img.shields.io/badge/Status-Em_preparação-713BFF?style=for-the-badge)](#distribuição)
 
 [Visão geral](#visão-geral) · [Recursos](#recursos) · [Atualizações](#atualizações) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
@@ -37,12 +37,13 @@ Coconut é um gerenciador independente de mods para Windows, pensado para transf
 | 🗂️ **Perfis** | Organize configurações por instalação e mantenha uma biblioteca compartilhada. |
 | 🛡️ **Backups e recuperação** | Preserve arquivos anteriores e acompanhe alterações com registros de operações. |
 | 🔗 **Dependências** | Identifique pré-requisitos declarados antes da instalação. |
+| 🌐 **Idiomas** | Português, English e 简体中文, selecionáveis na barra lateral. |
 | 🔄 **Atualizações** | Central separada para o programa e para os mods. |
 
 ## Atualizações
 
 <div align="center">
-<img src="./assets/central-atualizacoes.png" alt="Central de atualizações do Coconut 1.15.0" width="650" />
+<img src="./assets/central-atualizacoes.png" alt="Central de atualizações do Coconut 1.16.0" width="650" />
 <br />
 <sub>Prévia da central · As atualizações do programa e dos mods são independentes.</sub>
 </div>
