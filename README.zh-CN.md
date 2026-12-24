@@ -10,7 +10,7 @@
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![版本](https://img.shields.io/badge/版本-1.16.2-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![状态](https://img.shields.io/badge/状态-准备中-713BFF?style=for-the-badge)](#发行)
+[![状态](https://img.shields.io/badge/状态-1.16.2-713BFF?style=for-the-badge)](#发行)
 
 [概述](#概述) · [功能](#功能) · [更新](#更新) · [版本发布](https://github.com/FilipeSoaresS/Coconut/releases)
 
@@ -50,7 +50,7 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 <sub>更新中心预览 · 程序更新与模组更新相互独立</sub>
 </div>
 
-[GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases) 将作为正式发行渠道。
+[GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases) 是正式发行渠道。
 
 - 新版本附带应用程序可验证的数字签名更新清单。
 - 安装前会验证安装程序的 SHA-256 完整性以及清单签名。
@@ -59,8 +59,14 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 
 ## 发行
 
-> [!NOTE]
-> 发行版正在准备中，目前尚未在此页面发布公开安装程序。首个已签名版本可用后，将启用在线更新功能。
+### Windows x64 下载
+
+- **[安装版 (.exe)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — 运行安装程序并选择目标文件夹。
+- **[便携版 (.zip)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — 将 ZIP 完整解压到独立文件夹并运行 `Coconut-Portable.exe`。无需在 Windows 中安装，也无需管理员权限。
+
+两种版本采用相同的界面和官方更新中心。首次使用时，请授权下载经验证的官方依赖项（约 96 MB），或选择本地官方安装包。更新会保留现有文件夹和数据。
+
+文件也可从 [Downloads/1.16.2](./Downloads/1.16.2) 获取。请查阅 SHA-256 校验文件及相应签名。更新清单的签名不同于可执行文件的 Authenticode 签名。
 
 本仓库仅用于 Coconut 的文档、版本发布和更新。程序源代码保持私有。
 

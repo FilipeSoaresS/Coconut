@@ -10,7 +10,7 @@
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![Versão](https://img.shields.io/badge/Versão-1.16.2-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![Status](https://img.shields.io/badge/Status-Em_preparação-713BFF?style=for-the-badge)](#distribuição)
+[![Status](https://img.shields.io/badge/Status-1.16.2-713BFF?style=for-the-badge)](#distribuição)
 
 [Visão geral](#visão-geral) · [Recursos](#recursos) · [Atualizações](#atualizações) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
 
@@ -50,7 +50,7 @@ A versão 1.16.2 traz paisagens tropicais originais e discretas, painéis sem co
 <sub>Prévia da central · As atualizações do programa e dos mods são independentes.</sub>
 </div>
 
-O canal oficial de distribuição será o [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
+O canal oficial de distribuição é o [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
 
 - As novas versões do programa serão distribuídas com um manifesto de atualização assinado, verificável pelo aplicativo.
 - A integridade do instalador será validada por SHA-256 e assinatura do manifesto antes da instalação.
@@ -59,8 +59,14 @@ O canal oficial de distribuição será o [GitHub Releases](https://github.com/F
 
 ## Distribuição
 
-> [!NOTE]
-> A edição de distribuição está em preparação. Nenhum instalador público foi publicado nesta página ainda. O canal de atualização remota será habilitado após a liberação da primeira versão assinada.
+### Downloads para Windows x64
+
+- **[Instalador (.exe)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — execute e escolha a pasta de destino.
+- **[Portable (.zip)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — extraia o ZIP completo em uma pasta própria e abra `Coconut-Portable.exe`. Não exige instalação no Windows nem privilégios administrativos.
+
+Os dois formatos usam a mesma interface e a central oficial de atualizações. Na primeira utilização, autorize o download das dependências oficiais verificadas (cerca de 96 MB), ou selecione os pacotes oficiais locais. As atualizações preservam a pasta e os dados existentes.
+
+Os arquivos também estão na pasta [Downloads/1.16.2](./Downloads/1.16.2). Consulte os arquivos de SHA-256 e respectivas assinaturas. A assinatura do manifesto não é uma assinatura Authenticode do executável.
 
 Este repositório foi criado exclusivamente para documentação, versões e atualizações do Coconut. O código-fonte do programa permanece privado.
 

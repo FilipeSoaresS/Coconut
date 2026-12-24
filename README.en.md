@@ -10,7 +10,7 @@
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![Version](https://img.shields.io/badge/Version-1.16.2-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![Status](https://img.shields.io/badge/Status-In_preparation-713BFF?style=for-the-badge)](#distribution)
+[![Status](https://img.shields.io/badge/Status-1.16.2-713BFF?style=for-the-badge)](#distribution)
 
 [Overview](#overview) · [Features](#features) · [Updates](#updates) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
 
@@ -50,7 +50,7 @@ Version 1.16.2 introduces original, subtle tropical backdrops, panels without de
 <sub>Update center preview · Application and mod updates are independent.</sub>
 </div>
 
-The official distribution channel will be [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
+The official distribution channel is [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
 
 - New application versions will be distributed with a signed update manifest that the application can verify.
 - The installer’s SHA-256 integrity and manifest signature will be checked before installation.
@@ -59,8 +59,14 @@ The official distribution channel will be [GitHub Releases](https://github.com/F
 
 ## Distribution
 
-> [!NOTE]
-> The distribution edition is in preparation. No public installer has been published here yet. Online updates will be enabled after the first signed release becomes available.
+### Windows x64 downloads
+
+- **[Installer (.exe)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — run it and select a destination folder.
+- **[Portable (.zip)](https://github.com/FilipeSoaresS/Coconut/releases/tag/v1.16.2)** — extract the entire ZIP to its own folder and run `Coconut-Portable.exe`. No Windows installation or administrator privileges are required.
+
+Both formats share the same interface and official update center. On first use, authorize the download of verified official dependencies (about 96 MB) or select the official packages locally. Updates preserve the existing folder and data.
+
+Files are also available in [Downloads/1.16.2](./Downloads/1.16.2). Consult the SHA-256 files and corresponding signatures. The update manifest signature is not an Authenticode signature on the executable.
 
 This repository is reserved for Coconut's documentation, releases and updates. The application's source code remains private.
 
