@@ -9,7 +9,7 @@
 **轻松管理模组，保留个人设置，自由畅玩。**
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![版本](https://img.shields.io/badge/版本-1.16.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![版本](https://img.shields.io/badge/版本-1.16.2-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![状态](https://img.shields.io/badge/状态-准备中-713BFF?style=for-the-badge)](#发行)
 
 [概述](#概述) · [功能](#功能) · [更新](#更新) · [版本发布](https://github.com/FilipeSoaresS/Coconut/releases)
@@ -30,6 +30,8 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 
 ## 功能
 
+1.16.2 版本采用原创、低调的热带风格背景，移除面板的装饰性边框，并在语言选择器下方显示当前版本。
+
 | | Coconut 使用体验 |
 | :-- | :-- |
 | 📦 **模组库** | 导入 ZIP 压缩包，管理模组集合，并确认批量安装。 |
@@ -43,14 +45,14 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 ## 更新
 
 <div align="center">
-<img src="./assets/central-atualizacoes.zh-CN.png" alt="Coconut 1.16.0 更新中心预览" width="650" />
+<img src="./assets/central-atualizacoes.zh-CN.png" alt="Coconut 1.16.2 更新中心预览" width="650" />
 <br />
 <sub>更新中心预览 · 程序更新与模组更新相互独立</sub>
 </div>
 
 [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases) 将作为正式发行渠道。
 
-- 新版本的程序将通过带有可验证签名清单的安装程序发布。
+- 新版本附带应用程序可验证的数字签名更新清单。
 - 安装前会验证安装程序的 SHA-256 完整性以及清单签名。
 - 更新过程中将保留配置档案、模组、设置和备份。
 - 安装需要用户确认；程序不会接受未经验证的版本。
@@ -62,7 +64,7 @@ Coconut 是一款独立的 Windows 模组管理器，旨在通过直观、美观
 
 本仓库仅用于 Coconut 的文档、版本发布和更新。程序源代码保持私有。
 
-Coconut 是独立工具，与任何游戏开发商或发行商无从属关系。公开发行版不包含游戏文件或第三方模组。请仅使用您有权使用的内容和修改。发行包将提供适用的第三方库许可说明。
+Coconut 是独立工具，与任何游戏开发商或发行商无从属关系。公开发行版不包含游戏文件或第三方模组。请仅使用您有权使用的内容和修改。初次安装时，用户可授权下载经校验的官方依赖项，或在本地提供相同的安装包。发行包附带相应的许可协议和声明。
 
 ---
 

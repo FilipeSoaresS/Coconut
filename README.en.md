@@ -9,7 +9,7 @@
 **Manage your mods. Keep your settings. Play your way.**
 
 [![Windows](https://img.shields.io/badge/Windows-x64-00C8E8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FilipeSoaresS/Coconut/releases)
-[![Version](https://img.shields.io/badge/Version-1.16.0-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
+[![Version](https://img.shields.io/badge/Version-1.16.2-FF3CAC?style=for-the-badge)](https://github.com/FilipeSoaresS/Coconut/releases)
 [![Status](https://img.shields.io/badge/Status-In_preparation-713BFF?style=for-the-badge)](#distribution)
 
 [Overview](#overview) · [Features](#features) · [Updates](#updates) · [Releases](https://github.com/FilipeSoaresS/Coconut/releases)
@@ -30,6 +30,8 @@ Coconut is an independent mod manager for Windows, designed to make managing fil
 
 ## Features
 
+Version 1.16.2 introduces original, subtle tropical backdrops, panels without decorative outlines, and the current version displayed beneath the language selector.
+
 | | The Coconut experience |
 | :-- | :-- |
 | 📦 **Mod library** | Import ZIP packages, organize your collection and review batch installations. |
@@ -43,14 +45,14 @@ Coconut is an independent mod manager for Windows, designed to make managing fil
 ## Updates
 
 <div align="center">
-<img src="./assets/central-atualizacoes.en.png" alt="Coconut 1.16.0 update center preview" width="650" />
+<img src="./assets/central-atualizacoes.en.png" alt="Coconut 1.16.2 update center preview" width="650" />
 <br />
 <sub>Update center preview · Application and mod updates are independent.</sub>
 </div>
 
 The official distribution channel will be [GitHub Releases](https://github.com/FilipeSoaresS/Coconut/releases).
 
-- New application versions will be distributed through installers with a verifiable signed manifest.
+- New application versions will be distributed with a signed update manifest that the application can verify.
 - The installer’s SHA-256 integrity and manifest signature will be checked before installation.
 - Profiles, mods, settings and backups will be preserved during updates.
 - Installation requires user confirmation; the application does not accept unverified versions.
@@ -62,7 +64,7 @@ The official distribution channel will be [GitHub Releases](https://github.com/F
 
 This repository is reserved for Coconut's documentation, releases and updates. The application's source code remains private.
 
-Coconut is an independent tool and is not affiliated with game developers or publishers. The public edition does not include game files or third-party mods. Only use content and modifications you are authorized to use. Applicable third-party library licenses will be documented in the distribution.
+Coconut is an independent tool and is not affiliated with game developers or publishers. The public edition does not include game files or third-party mods. Only use content and modifications you are authorized to use. On first installation, users can authorize downloading verified official dependencies or provide the same packages locally. Their licenses and notices are supplied with the distribution.
 
 ---
 
